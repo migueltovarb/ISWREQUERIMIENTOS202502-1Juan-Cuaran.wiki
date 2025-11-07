@@ -9,12 +9,12 @@ Toda la documentación está organizada en secciones, siguiendo un orden formal 
 
 Capítulo | Contenido
 -- | --
-|1. Introducción | Propósito, alcance y convenciones del documento|
-|2. Descripción General | Perspectiva del producto, funciones, usuarios y entorno operativo|
+|1. Introducción | Propósito del producto|
+|2. Descripción General | Perspectiva del producto|
 |3. Requerimientos de Interfaces | UI, hardware, software y comunicaciones|
-|4. Características del Sistema | Módulos y todas las Historias de Usuario|
-|5. Requisitos No Funcionales | Objetivos de negocio, restricciones y arquitectura de calidad|
+|4. Características del Sistema |Historias de Usuario divididas en módulos del sistema|
+|5. Requisitos No Funcionales | Objetivos o restricciones de negocio y escenarios de calidad de software|
 
-Resumen del sistema
+**Resumen del sistema**
 
 Es un software para control y auditoría de acceso a instalaciones físicas mediante credenciales digitales y lector QR, con registro de eventos, generación de reportes, administración de usuarios y soporte a continuidad operativa sin Internet.
