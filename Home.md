@@ -1,7 +1,7 @@
 El presente proyecto describe la documentación de un sistema de control de acceso para un edificio para la materia de Ingeniería de Requisitos, segundo semestre del año 2025. 
 
-* Autor: Juan Esteban Cuaran Santander
-* Correo institucional: juan.cuaran@campusucc.edu.co
+* **Autor:** Juan Esteban Cuaran Santander
+* **Correo institucional**: juan.cuaran@campusucc.edu.co
 
 Este repositorio contiene la documentación completa del sistema de control de acceso para edificios, desarrollado como producto de software que permite controlar, registrar y auditar los accesos mediante credenciales digitales, soportando modo offline y herramientas de verificación de seguridad.
 
