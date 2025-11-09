@@ -10,7 +10,7 @@ Toda la documentación está organizada en secciones, siguiendo un orden formal 
 Capítulo | Contenido
 -- | --
 |[1. Introducción](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1Juan-Cuaran/wiki/1.-Introduccion )|Propósito del producto|
-|[2. Descripción General](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1Juan-Cuaran/wiki/2.-Descripcion-General )|Perspectiva del producto|
+|[2. Descripción General](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1Juan-Cuaran/wiki/2.-Descripcion-General )|Descripción del producto|
 |[3. Requerimientos de Interfaces](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1Juan-Cuaran/wiki/3.-Requerimientos-de-interfaces-externas )| UI, hardware, software y comunicaciones|
 |[4. Características del Sistema](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1Juan-Cuaran/wiki/4.-Caracteristicas-del-sistema )|Historias de Usuario divididas en módulos del sistema|
 |[5. Requisitos No Funcionales](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1Juan-Cuaran/wiki/5.-Requisitos-No-Funcionales )|Objetivos o restricciones de negocio y escenarios de calidad de software|
