@@ -17,4 +17,4 @@ Capítulo | Contenido
 
 **Resumen del sistema**
 
-Es un software para control y auditoría de acceso a instalaciones físicas mediante credenciales digitales y lector QR, con registro de eventos, generación de reportes, administración de usuarios y soporte a continuidad operativa sin Internet.
+Es un software para control y auditoría de acceso a instalaciones físicas mediante credenciales digitales y lector QR, con registro de eventos, generación de reportes, administración de usuarios, soporte a continuidad operativa sin Internet y un modo emergencia en caso que se presenten accidentes  o percances en el interior del edificio.
