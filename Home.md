@@ -14,7 +14,7 @@ Capítulo | Contenido
 
 ## Descripción general del proyecto
 
-El [BACS](https://proyecto-final-7gll.onrender.com/) tiene como finalidad modernizar los procesos de verificación, identificación y registro de acceso al edificio.
+El [BACS](https://proyecto-final-7gll.onrender.com ) tiene como finalidad modernizar los procesos de verificación, identificación y registro de acceso al edificio.
 El sistema busca:
 
 * Incrementar los niveles de seguridad física.
