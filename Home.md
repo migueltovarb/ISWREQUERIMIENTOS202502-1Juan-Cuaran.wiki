@@ -14,7 +14,7 @@ Capítulo | Contenido
 
 ## Descripción general del proyecto
 
-El SCAE tiene como finalidad modernizar los procesos de verificación, identificación y registro de acceso al edificio.
+El [BACS](https://proyecto-final-7gll.onrender.com/) tiene como finalidad modernizar los procesos de verificación, identificación y registro de acceso al edificio.
 El sistema busca:
 
 * Incrementar los niveles de seguridad física.
@@ -70,3 +70,15 @@ En esta wiki se presenta:
 * Estudiante de Ingeniería de Software
 * Universidad Cooperativa de Colombia
 * Correo: juan.cuaran@campusucc.edu.co
+
+## NOTA: APLICACION DESPLEGADA EN RENDER 
+
+Usuario de prueba
+
+Rol Vigilante 👍 : 
+ID: 1081277506
+CONTRASEÑA: Juanca01
+
+Rol Administrador 👍  :
+ID:1081277507
+CONTRASEÑA: Juanes123
