@@ -76,9 +76,9 @@ En esta wiki se presenta:
 Usuario de prueba
 
 Rol Vigilante 👍 : 
-ID: 1081277506
+ID: 10812771256
 CONTRASEÑA: Juanca01
 
 Rol Administrador 👍  :
-ID:1081277507
+ID:10812775012
 CONTRASEÑA: Juanes123
